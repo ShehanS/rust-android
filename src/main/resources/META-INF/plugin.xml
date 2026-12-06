@@ -1,11 +1,10 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
     <id>com.github.shehans.rustandroid</id>
-    <name>rust-android</name>
-    <vendor>shehans</vendor>
+    <name>Rustroid</name>
+    <vendor email="shehan.salinda92@gmail.com">Shehan Shalinda</vendor>
     <description><![CDATA[
-        <p><b>rust-android</b> is a repository that provides a pure template to make it easier to create a new plugin project.</p>
-        <p>The main goal of this template is to speed up the setup phase of plugin development for both new and experienced developers by preconfiguring the project scaffold and CI, linking to the proper documentation pages, and keeping everything organized.</p>
+        <p>Run a Rust executable directly on Android over ADB, or deploy a shared library and launch a JNI test activity from RustRover.</p>
     ]]></description>
 
     <depends>com.intellij.modules.platform</depends>
@@ -13,7 +12,6 @@
     <resource-bundle>messages.MyBundle</resource-bundle>
 
     <extensions defaultExtensionNs="com.intellij">
-        <toolWindow factoryClass="com.github.shehans.rustandroid.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
-        <postStartupActivity implementation="com.github.shehans.rustandroid.startup.MyProjectActivity" />
+        <toolWindow factoryClass="com.github.shehans.rustandroid.toolWindow.AndroidToolWindowFactory" id="Rustroid" anchor="right" icon="/icons/rustroid.svg"/>
     </extensions>
 </idea-plugin>
